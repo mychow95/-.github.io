@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratory-8</title>
+<meta name="description" content="Laboratory-8 (Lab 8) mines public health data, develops the best findings into solutions, and delivers them.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ctitle%3ELaboratory-8%20(Lab%208)%3C/title%3E%3Cdefs%3E%3ClinearGradient%20id='lg'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%2314D3A2'/%3E%3Cstop%20offset='1'%20stop-color='%233A64FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='32'%20height='32'%20rx='9'%20fill='url(%23lg)'/%3E%3Ccircle%20cx='16'%20cy='11'%20r='4.6'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='2.6'/%3E%3Ccircle%20cx='16'%20cy='21.2'%20r='5.4'%20fill='none'%20stroke='%23FFFFFF'%20stroke-opacity='.78'%20stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add("js");
+</script>
+<style>
+:root{--bg:#F8F9FB;--panel:#FFFFFF;--panel2:#F0F2F6;--line:#E3E7EE;--ink:#0B1220;--mute:#586275;
+--o:#2154E8;--o2:#1B44BF;--on-o:#FFFFFF;--b:#14C99B;--btn:#0B1220;--btn2:#27334F;--on-btn:#FFFFFF;
+--grad:linear-gradient(120deg,#0FB88C,#2B5BFF);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#05080F;--panel:#0D1422;--panel2:#131C2E;--line:#1C2740;--ink:#F2F5FA;--mute:#97A3B8;
+--o:#7FA2FF;--o2:#A5BDFF;--on-o:#05080F;--b:#3EE8B5;--btn:#F2F5FA;--btn2:#D3DBEA;--on-btn:#05080F;
+--grad:linear-gradient(120deg,#3EE8B5,#6E9BFF)}}
+@view-transition{navigation:auto}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background-color:var(--bg);
+background-image:radial-gradient(900px 440px at 88% -6%,color-mix(in srgb,var(--o) 15%,transparent),transparent 70%),radial-gradient(700px 380px at -4% 0%,color-mix(in srgb,var(--b) 11%,transparent),transparent 70%);
+background-repeat:no-repeat;color:var(--ink);font:400 1.08rem/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column;position:relative;isolation:isolate}
+body:before{content:"";position:absolute;inset:0 0 auto 0;height:640px;z-index:-1;pointer-events:none;background-image:radial-gradient(color-mix(in srgb,var(--ink) 16%,transparent) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+main{flex:1;width:100%}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--o);color:var(--on-o);padding:10px 16px;border-radius:8px;z-index:50}
+.skip:focus{left:12px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.mono{font:500 .78rem "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--o)}
+
+/* page transitions (cross-document View Transitions, progressive enhancement) */
+::view-transition-old(root){animation:vt-out .2s cubic-bezier(.4,0,1,1) both}
+::view-transition-new(root){animation:vt-in .42s cubic-bezier(.16,1,.3,1) both}
+@keyframes vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(14px)}}
+.top{view-transition-name:topbar}
+::view-transition-old(topbar),::view-transition-new(topbar){animation:none;mix-blend-mode:normal}
+@supports not (view-transition-name:a){main{animation:vt-in .5s cubic-bezier(.16,1,.3,1) both}}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand svg{width:36px;height:36px;flex:none;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.brand:hover svg{transform:rotate(-8deg) scale(1.06)}
+.brand b{font:800 1.18rem/1 "Bricolage Grotesque",system-ui,sans-serif;display:block;letter-spacing:-.02em}
+.brand small{display:block;font:500 .6rem/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:5px}
+nav div{display:flex;gap:26px;font-size:.94rem;align-items:center}
+nav div a{text-decoration:none;color:var(--mute);position:relative;padding:4px 0;transition:color .2s}
+nav div a:not(.cta):after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1)}
+nav div a:not(.cta):hover,nav div a[aria-current]{color:var(--ink)}
+nav div a:not(.cta):hover:after,nav div a[aria-current]:after{transform:scaleX(1)}
+nav div a.cta{color:var(--on-btn);background:var(--btn);padding:9px 18px;border-radius:999px;font-weight:600;transition:background .2s,transform .2s}
+nav div a.cta:hover{background:var(--btn2);transform:translateY(-1px)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:var(--on-btn);padding:14px 28px;border-radius:999px;font:600 1rem "Instrument Sans",system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.btn:hover{background:var(--btn2);transform:translateY(-2px);box-shadow:0 14px 26px -14px color-mix(in srgb,var(--ink) 60%,transparent)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover svg{transform:translateX(3px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:10px}
+.btn.ghost:hover{border-color:var(--o);box-shadow:none;background:transparent}
+
+/* page header on inner pages */
+.page{padding:88px 0 40px}
+.page h1{font-size:clamp(2.4rem,5.5vw,4rem);font-weight:800;margin:14px 0 18px;max-width:16ch}
+.page p.lede{color:var(--mute);max-width:52ch;font-size:1.18rem}
+section{padding:48px 0 72px}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:700;margin:10px 0 12px}
+.small{color:var(--mute);font-size:.95rem;max-width:62ch}
+.h-sm{font-size:1.3rem;margin:64px 0 6px}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;display:block;text-decoration:none;color:inherit;transition:border-color .25s,transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.card:hover{border-color:color-mix(in srgb,var(--o) 55%,var(--line));transform:translateY(-4px);box-shadow:0 18px 34px -18px color-mix(in srgb,var(--o) 45%,transparent)}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:1rem}
+.ico{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--o) 12%,transparent);color:var(--o);margin-bottom:18px;transition:background .3s,color .3s,transform .4s cubic-bezier(.16,1,.3,1)}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .ico{background:var(--o);color:var(--on-o);transform:rotate(-6deg) scale(1.06)}
+.tag{display:block;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:var(--o);font-weight:600;font-size:.95rem}
+.go svg{width:16px;height:16px;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.card:hover .go svg{transform:translateX(5px)}
+.pill{display:inline-block;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.pill.o{border-color:var(--o);color:var(--o)}
+
+/* home flow */
+.flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.flow li{position:relative}
+.flow li:not(:last-child):after{content:"";position:absolute;top:50%;right:-40px;width:40px;height:2px;background:var(--grad);transform-origin:left;transition:transform .7s cubic-bezier(.16,1,.3,1) .5s}
+.js .flow li:not(:last-child):after{transform:scaleX(0)}
+.js .flow.in li:not(:last-child):after{transform:none}
+.flow .card{height:100%}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:84px 0 72px}
+.hero h1{font-size:clamp(4.5rem,13vw,9rem);font-weight:800;line-height:.9;margin:14px 0 22px;letter-spacing:-.045em}
+.hero h1 em{font-style:normal;display:inline-block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+.hero p{color:var(--mute);max-width:34ch;font-size:1.28rem;margin-bottom:32px}
+.plot{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:14px;box-shadow:0 30px 60px -30px color-mix(in srgb,var(--o) 40%,transparent)}
+canvas{width:100%;height:320px;display:block}
+.plot figcaption{display:flex;justify-content:flex-end;padding:10px 6px 2px}
+.plot button{font:600 .85rem "Instrument Sans",system-ui,sans-serif;background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer;transition:border-color .2s}
+.plot button:hover{border-color:var(--o)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.stat{background:var(--panel);padding:28px 22px}
+.stat b{display:block;font:800 2.6rem "Bricolage Grotesque",system-ui,sans-serif;color:var(--o);line-height:1;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.stat span{font-size:.92rem;color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:.95rem}
+.step.first{border-color:var(--o);color:var(--o);font-weight:600}
+.arrow{color:var(--b)}
+
+/* score */
+.score{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;margin-top:20px}
+.big{font:800 3.8rem "Bricolage Grotesque",system-ui,sans-serif;color:var(--o);line-height:1}
+.big span{font-size:1.2rem;color:var(--mute)}
+.bar{height:10px;background:var(--panel2);border-radius:999px;overflow:hidden;margin:12px 0}
+.bar i{display:block;height:100%;width:84%;background:var(--grad);border-radius:999px;transform-origin:left;transition:transform 1.3s cubic-bezier(.16,1,.3,1) .3s}
+.js .score .bar i{transform:scaleX(0)}
+.js .score.in .bar i{transform:none}
+.score p{color:var(--mute);font-size:1rem}
+
+/* board */
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.col h3{font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.chip{background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--o);border-radius:10px;padding:11px 13px;margin-bottom:9px;font-size:.95rem;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.chip:hover{transform:translateX(4px)}
+.chip.gate{border-left-color:var(--b);color:var(--mute)}
+
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);padding:32px 0 56px}
+.next a{color:var(--o);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.next a svg{width:18px;height:18px;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.next a:hover svg.r{transform:translateX(5px)}
+.next a:hover svg.l{transform:translateX(-5px)}
+
+/* enquiry */
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:720px}
+label{display:block;font-size:.85rem;color:var(--mute);margin-bottom:6px}
+input,select,textarea{width:100%;background:var(--panel);border:1.5px solid var(--line);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--o);box-shadow:0 0 0 4px color-mix(in srgb,var(--o) 18%,transparent)}
+textarea{min-height:120px;resize:vertical}
+.full{grid-column:1/-1}
+
+footer{padding:30px 0 46px;color:var(--mute);font-size:.86rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-direction:column;gap:6px}
+footer small{font-size:.78rem;opacity:.85}
+
+/* motion: entrance + scroll reveal */
+.rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+ .grid3,.board,.score,form,.flow{grid-template-columns:1fr}
+ .flow{gap:20px}.flow li:not(:last-child):after{display:none}
+ .hero{grid-template-columns:1fr;padding-top:48px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ nav{flex-wrap:wrap;height:auto;padding:12px 0 10px;row-gap:10px}
+ nav div{width:100%;flex-wrap:wrap;gap:6px 18px;font-size:.88rem}
+ html{scroll-padding-top:120px}
+ .btn.ghost{margin:10px 0 0}
+ .page{padding-top:56px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .js .rv,.js .score .bar i,.js .flow li:not(:last-child):after{opacity:1;transform:none}
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><div class="top"><div class="wrap"><nav><a class="brand" href="index.html" aria-label="Laboratory-8 home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14D3A2"/><stop offset="1" stop-color="#3A64FF"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><circle cx="16" cy="11" r="4.6" fill="none" stroke="#FFFFFF" stroke-width="2.6"/><circle cx="16" cy="21.2" r="5.4" fill="none" stroke="#FFFFFF" stroke-opacity=".78" stroke-width="2.6"/></svg><span><b>Laboratory-8</b><small>Lab 8</small></span></a><div><a href="index.html" aria-current="page">Home</a><a href="data.html">Data</a><a href="development.html">Development</a><a href="delivery.html">Delivery</a><a class="cta" href="index.html#enquire">Enquire</a></div></nav></div></div>
+<main class="wrap" id="main">
+
+<header class="hero">
+<div>
+<span class="mono rise">Laboratory-8</span>
+<h1 class="rise" style="--d:.08s">Lab <em>8</em></h1>
+<p class="rise" style="--d:.18s">Public health data, turned into delivered outcomes.</p>
+<span class="rise" style="--d:.28s"><a class="btn" href="data.html">Explore our work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn ghost" href="#enquire">Enquire</a></span>
+</div>
+<figure class="plot rise" style="--d:.2s">
+<canvas id="c" role="img" aria-label="Animated scatter plot where mixed dots sort into two groups"></canvas>
+<figcaption><button id="t" type="button">Mix the data</button></figcaption>
+</figure>
+</header>
+
+<section style="padding-top:24px">
+<span class="mono rv">How we work</span>
+<h2 class="rv" style="--d:.06s">Three steps.</h2>
+<ol class="flow" style="margin-top:28px">
+<li class="rv"><a class="card" href="data.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span><span class="tag">Step 1</span><h3>Data</h3><p>Find patterns in public health data.</p><span class="go">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a></li>
+<li class="rv" style="--d:.12s"><a class="card" href="development.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg></span><span class="tag">Step 2</span><h3>Development</h3><p>Turn the best findings into solutions.</p><span class="go">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a></li>
+<li class="rv" style="--d:.24s"><a class="card" href="delivery.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span><span class="tag">Step 3</span><h3>Delivery</h3><p>Plan it, build it, and hand it over.</p><span class="go">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a></li>
+</ol>
+</section>
+
+<section id="enquire" style="border-top:1px solid var(--line)">
+<span class="mono rv">Enquire</span>
+<h2 class="rv" style="--d:.06s">Have a dataset or a question?</h2>
+<p class="small rv" style="margin-bottom:28px;--d:.1s">Fill this in and it opens an email to us, ready to send.</p>
+<form id="f" autocomplete="on" class="rv" style="--d:.14s">
+<div><label for="n">Your name</label><input id="n" required></div>
+<div><label for="e">Your email</label><input id="e" type="email" required></div>
+<div class="full"><label for="k">What is this about?</label><select id="k"><option>A question</option><option>A dataset to look at</option><option>Collaboration</option><option>Something else</option></select></div>
+<div class="full"><label for="m">Your message</label><textarea id="m" required></textarea></div>
+<div class="full"><button class="btn" type="submit">Send enquiry <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
+</form>
+</section>
+
+</main>
+<footer><div class="wrap"><span>&copy; <span id="y"></span> Laboratory-8 (Lab 8). Research leads are statistical associations, not medical advice or proven findings.</span><small>Icons: Lucide (ISC licence). Fonts: Bricolage Grotesque, Instrument Sans and JetBrains Mono (SIL Open Font Licence).</small></div></footer>
+<script>
+document.getElementById("y").textContent=new Date().getFullYear();
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const els=[...document.querySelectorAll(".rv,.flow,.score")];
+function countUp(el){
+ const to=+el.dataset.count,t0=performance.now(),d=1400;
+ (function f(t){const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,4);
+  el.textContent=Math.round(to*e).toLocaleString("en-GB");if(p<1)requestAnimationFrame(f)})(t0);
+}
+if("IntersectionObserver" in window&&!reduce){
+ const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){
+   e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(countUp);io.unobserve(e.target)}}),
+  {threshold:.15,rootMargin:"0px 0px -6% 0px"});
+ els.forEach(e=>io.observe(e));
+}else{els.forEach(e=>e.classList.add("in"))}
+
+const EMAIL="hello@example.com";
+document.getElementById("f").addEventListener("submit",ev=>{
+ ev.preventDefault();const v=id=>document.getElementById(id).value;
+ location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Enquiry: "+v("k"))+"&body="+encodeURIComponent("Name: "+v("n")+"\nEmail: "+v("e")+"\n\n"+v("m"));
+});
+const cv=document.getElementById("c"),cx=cv.getContext("2d"),btn=document.getElementById("t");
+let W,H,sorted=false,pts=[];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function size(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);layout()}
+function layout(){
+ if(!pts.length)for(let i=0;i<150;i++)pts.push({g:i%2,x:0,y:0});
+ pts.forEach(p=>{p.mx=rnd(20,W-20);p.my=rnd(20,H-20);
+  const c=p.g?W*.72:W*.28;p.sx=Math.min(W-16,Math.max(16,c+rnd(-1,1)*W*.17+rnd(-1,1)*W*.05));
+  p.sy=Math.min(H-16,Math.max(16,H/2+rnd(-1,1)*H*.3+rnd(-1,1)*H*.08));
+  if(p.x===0){p.x=p.mx;p.y=p.my}});
+ if(reduce){pts.forEach(p=>{p.x=p.sx;p.y=p.sy});sorted=true;btn.textContent="Mix the data";draw()}
+}
+function draw(){cx.clearRect(0,0,W,H);const a=css("--o"),b=css("--b");
+ pts.forEach(p=>{cx.beginPath();cx.arc(p.x,p.y,5,0,7);cx.fillStyle=p.g?b:a;cx.globalAlpha=.9;cx.fill()})}
+function tick(){let moving=false;
+ pts.forEach(p=>{const tx=sorted?p.sx:p.mx,ty=sorted?p.sy:p.my,dx=tx-p.x,dy=ty-p.y;
+  if(Math.abs(dx)+Math.abs(dy)>.3){p.x+=dx*.06;p.y+=dy*.06;moving=true}});
+ draw();if(moving)requestAnimationFrame(tick)}
+function go(s){sorted=s;btn.textContent=s?"Mix the data":"Sort the data";reduce?(pts.forEach(p=>{p.x=s?p.sx:p.mx;p.y=s?p.sy:p.my}),draw()):tick()}
+btn.onclick=()=>go(!sorted);
+matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
+addEventListener("resize",()=>{pts.forEach(p=>p.x=0);size();draw()});
+size();draw();if(!reduce)setTimeout(()=>go(true),1400);
+</script>
+</body>
+</html>
