@@ -498,14 +498,12 @@ if("IntersectionObserver" in window&&!reduce){
   send.disabled=true;msg.textContent="Sending...";
   try{
    const r=await fetch(URL_,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({first,last,email,consent:true,page:location.pathname})});
-   const j=await r.json();if(!j.ok||!j.file)throw new Error(j.error||"failed");
-   const bin=atob(j.file),bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-   dl.href=URL.createObjectURL(new Blob([bytes],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}));
-   dl.download=j.name||"Laboratory-8 full release.xlsx";
+   const j=await r.json();if(!j.ok)throw new Error(j.error||"failed");
+   dl.href="laboratory-8-full-release.xlsx";dl.download="Laboratory-8 full release.xlsx";
    try{localStorage.setItem("lab8_release",JSON.stringify({first,last,email}))}catch(e){}
    $("gate-name").textContent=first;msg.textContent="";form.hidden=true;done.hidden=false;send.disabled=false;
    dl.focus();
-  }catch(err){msg.textContent="Sorry, that did not go through. Please check your details and try again.";send.disabled=false}
+  }catch(err){const m=String(err&&err.message||"");msg.textContent=m==="oldscript"?"Set-up note: the sign-up script has not been updated to the latest version yet.":m==="invalid"?"Please check your details and try again.":m==="server"?"Set-up note: the script could not read the release file in Google Drive.":"Sorry, that did not go through. If this keeps happening, email teamlaboratory8@gmail.com.";send.disabled=false}
  });
 })();
 </script>
