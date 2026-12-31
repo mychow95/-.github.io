@@ -1,0 +1,151 @@
+rank,code,neighbourhood,ward,council,icb,health_rank,deprivation_decile,patients_per_gp,gp_percentile,gp_percentile_basis,access_gap_score,status,first_seen,last_scored,moved,batch
+1,E01020972,Hastings 005A,Baird,Hastings,NHS Sussex,176,1,6412,0.9912,derived,99.3,priority,2026-12-30,2026-12-31,0,Baseline
+2,E01024683,Thanet 013B,Newington,Thanet,NHS Kent and Medway,570,1,8505,0.9969,derived,99.0,priority,2026-12-30,2026-12-31,0,Baseline
+3,E01013136,North East Lincolnshire 002A,East Marsh,North East Lincolnshire,NHS Humber and North Yorkshire,20,1,4228,0.9649,derived,98.2,priority,2026-12-30,2026-12-31,0,Baseline
+4,E01021015,Hastings 005D,Tressell,Hastings,NHS Sussex,927,1,6568,0.9915,derived,98.2,priority,2026-12-30,2026-12-31,0,Baseline
+5,E01021019,Hastings 003E,Wishing Tree,Hastings,NHS Sussex,227,1,4315,0.9688,derived,98.1,priority,2026-12-30,2026-12-31,0,Baseline
+6,E01007024,Sefton 024C,Manor,Sefton,NHS Cheshire and Merseyside,890,1,5340,0.9844,derived,97.9,priority,2026-12-30,2026-12-31,0,Baseline
+7,E01011130,Kirklees 017B,Dewsbury East,Kirklees,NHS West Yorkshire,999,1,5677,0.9876,derived,97.9,priority,2026-12-30,2026-12-31,0,Baseline
+8,E01006248,Wigan 031A,Leigh Central & Higher Folds,Wigan,NHS Greater Manchester,1229,1,6396,0.9906,derived,97.7,priority,2026-12-30,2026-12-31,0,Baseline
+9,E01006284,Wigan 027C,Leigh West,Wigan,NHS Greater Manchester,1373,1,7226,0.9929,derived,97.6,priority,2026-12-30,2026-12-31,0,Baseline
+10,E01035473,North East Lincolnshire 002E,East Marsh,North East Lincolnshire,NHS Humber and North Yorkshire,214,1,3901,0.9547,derived,97.4,priority,2026-12-30,2026-12-31,0,Baseline
+11,E01020983,Hastings 011B,Central St Leonards,Hastings,NHS Sussex,1042,1,4769,0.9769,derived,97.3,priority,2026-12-30,2026-12-31,0,Baseline
+12,E01012574,Blackburn with Darwen 003A,Bastwell & Daisyfield,Blackburn with Darwen,NHS Lancashire and South Cumbria,1668,1,7150,0.9939,derived,97.2,priority,2026-12-30,2026-12-31,0,Baseline
+13,E01012595,Blackburn with Darwen 009A,Ewood,Blackburn with Darwen,NHS Lancashire and South Cumbria,1072,1,4539,0.9737,derived,97.1,priority,2026-12-30,2026-12-31,0,Baseline
+14,E01022026,Tendring 016C,St James,Tendring,NHS Suffolk and North East Essex,614,1,4072,0.9603,derived,97.1,priority,2026-12-30,2026-12-31,0,Baseline
+15,E01024687,Thanet 013E,Northwood,Thanet,NHS Kent and Medway,1553,1,5917,0.9883,derived,97.1,priority,2026-12-30,2026-12-31,0,Baseline
+16,E01006336,Wigan 027D,Leigh West,Wigan,NHS Greater Manchester,716,1,4042,0.9593,derived,96.9,priority,2026-12-30,2026-12-31,0,Baseline
+17,E01022833,Gosport 008C,Forton,Gosport,NHS Hampshire and Isle of Wight,1285,1,4740,0.9761,derived,96.9,priority,2026-12-30,2026-12-31,0,Baseline
+18,E01011106,Kirklees 029C,Ashbrow,Kirklees,NHS West Yorkshire,1866,1,6943,0.9918,derived,96.8,priority,2026-12-30,2026-12-31,0,Baseline
+19,E01013138,North East Lincolnshire 006A,East Marsh,North East Lincolnshire,NHS Humber and North Yorkshire,378,1,3769,0.9476,derived,96.8,priority,2026-12-30,2026-12-31,0,Baseline
+20,E01020989,Hastings 011E,Gensing,Hastings,NHS Sussex,1600,1,5378,0.9836,derived,96.8,priority,2026-12-30,2026-12-31,0,Baseline
+21,E01006296,Wigan 037A,Leigh South,Wigan,NHS Greater Manchester,1802,1,5844,0.9878,derived,96.7,priority,2026-12-30,2026-12-31,0,Baseline
+22,E01006326,Wigan 033D,Leigh Central & Higher Folds,Wigan,NHS Greater Manchester,1757,1,5675,0.9864,derived,96.7,priority,2026-12-30,2026-12-31,0,Baseline
+23,E01024667,Thanet 016D,Eastcliff,Thanet,NHS Kent and Medway,436,1,3762,0.9473,derived,96.7,priority,2026-12-30,2026-12-31,0,Baseline
+24,E01024877,Burnley 003D,Daneshouse with Stoneyholme,Burnley,NHS Lancashire and South Cumbria,823,1,3963,0.9564,derived,96.6,priority,2026-12-30,2026-12-31,0,Baseline
+25,E01006297,Wigan 034D,Leigh South,Wigan,NHS Greater Manchester,1462,1,4506,0.9734,derived,96.5,priority,2026-12-30,2026-12-31,0,Baseline
+26,E01011045,Kirklees 031D,Greenhead,Kirklees,NHS West Yorkshire,2045,1,6894,0.9912,derived,96.5,priority,2026-12-30,2026-12-31,0,Baseline
+27,E01012594,Blackburn with Darwen 012A,Ewood,Blackburn with Darwen,NHS Lancashire and South Cumbria,676,1,3788,0.9483,derived,96.4,priority,2026-12-30,2026-12-31,0,Baseline
+28,E01021970,Tendring 016A,Coppins,Tendring,NHS Suffolk and North East Essex,437,1,3648,0.9415,derived,96.4,priority,2026-12-30,2026-12-31,0,Baseline
+29,E01011101,Kirklees 025A,Ashbrow,Kirklees,NHS West Yorkshire,2336,1,7537,0.9942,derived,96.2,priority,2026-12-30,2026-12-31,0,Baseline
+30,E01013144,North East Lincolnshire 004A,Freshney,North East Lincolnshire,NHS Humber and North Yorkshire,444,1,3595,0.9378,derived,96.2,priority,2026-12-30,2026-12-31,0,Baseline
+31,E01022027,Tendring 016D,Pier,Tendring,NHS Suffolk and North East Essex,647,1,3679,0.9435,derived,96.2,priority,2026-12-30,2026-12-31,0,Baseline
+32,E01017032,Portsmouth 027C,Charles Dickens,Portsmouth,NHS Hampshire and Isle of Wight,520,2,3601,0.9379,derived,96.1,priority,2026-12-30,2026-12-31,0,Baseline
+33,E01022025,Tendring 016B,St James,Tendring,NHS Suffolk and North East Essex,18,1,3436,0.924,derived,96.1,priority,2026-12-30,2026-12-31,0,Baseline
+34,E01006283,Wigan 027B,Leigh West,Wigan,NHS Greater Manchester,2605,1,8169,0.9966,derived,95.9,priority,2026-12-30,2026-12-31,0,Baseline
+35,E01007026,Sefton 024D,Manor,Sefton,NHS Cheshire and Merseyside,2011,2,4845,0.9779,derived,95.9,priority,2026-12-30,2026-12-31,0,Baseline
+36,E01011107,Kirklees 029D,Dalton,Kirklees,NHS West Yorkshire,1765,1,4235,0.9663,derived,95.7,priority,2026-12-30,2026-12-31,0,Baseline
+37,E01020993,Hastings 003A,Hollington,Hastings,NHS Sussex,1273,1,3851,0.9517,derived,95.7,priority,2026-12-30,2026-12-31,0,Baseline
+38,E01020995,Hastings 003C,Hollington,Hastings,NHS Sussex,749,1,3588,0.9366,derived,95.7,priority,2026-12-30,2026-12-31,0,Baseline
+39,E01021997,Tendring 001A,Harwich & Kingsway,Tendring,NHS Suffolk and North East Essex,1727,1,4135,0.9632,derived,95.6,priority,2026-12-30,2026-12-31,0,Baseline
+40,E01022043,Tendring 014B,St John's,Tendring,NHS Suffolk and North East Essex,1251,1,3797,0.9491,derived,95.6,priority,2026-12-30,2026-12-31,0,Baseline
+41,E01007385,Barnsley 019D,Dodworth,Barnsley,NHS South Yorkshire,655,2,3520,0.93,derived,95.5,priority,2026-12-30,2026-12-31,0,Baseline
+42,E01012114,Redcar and Cleveland 009B,Grangetown,Redcar and Cleveland,NHS North East and North Cumbria,112,1,3369,0.915,derived,95.5,priority,2026-12-30,2026-12-31,0,Baseline
+43,E01012586,Blackburn with Darwen 005B,Wensley Fold,Blackburn with Darwen,NHS Lancashire and South Cumbria,1125,1,3676,0.9434,derived,95.5,priority,2026-12-30,2026-12-31,0,Baseline
+44,E01007341,Barnsley 008A,Cudworth,Barnsley,NHS South Yorkshire,429,1,3426,0.9218,derived,95.4,priority,2026-12-30,2026-12-31,0,Baseline
+45,E01012655,Blackburn with Darwen 006E,Blackburn Central,Blackburn with Darwen,NHS Lancashire and South Cumbria,28,1,3328,0.9108,derived,95.4,priority,2026-12-30,2026-12-31,0,Baseline
+46,E01020982,Hastings 011A,Central St Leonards,Hastings,NHS Sussex,2104,1,4359,0.9706,derived,95.4,priority,2026-12-30,2026-12-31,0,Baseline
+47,E01033104,Kingston upon Hull 029E,St Andrew's & Docklands,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,311,2,3395,0.9186,derived,95.4,priority,2026-12-30,2026-12-31,0,Baseline
+48,E01006305,Wigan 012A,Ince,Wigan,NHS Greater Manchester,1619,1,3897,0.9539,derived,95.3,priority,2026-12-30,2026-12-31,0,Baseline
+49,E01006309,Wigan 012C,Ince,Wigan,NHS Greater Manchester,1503,2,3804,0.9505,derived,95.3,priority,2026-12-30,2026-12-31,0,Baseline
+50,E01022818,Gosport 005D,Forton,Gosport,NHS Hampshire and Isle of Wight,2371,1,4723,0.9768,derived,95.3,priority,2026-12-30,2026-12-31,0,Baseline
+51,E01006308,Wigan 012B,Ince,Wigan,NHS Greater Manchester,1768,1,3946,0.9564,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+52,E01012572,Blackburn with Darwen 007B,Blackburn Central,Blackburn with Darwen,NHS Lancashire and South Cumbria,1674,1,3880,0.9536,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+53,E01012624,Blackburn with Darwen 009E,Mill Hill & Moorgate,Blackburn with Darwen,NHS Lancashire and South Cumbria,593,1,3420,0.9225,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+54,E01012864,Kingston upon Hull 027D,Newington & Gipsyville,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,2124,1,4247,0.9671,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+55,E01014249,Stoke-on-Trent 011A,Moorcroft & Sneyd Green,Stoke-on-Trent,NHS Staffordshire and Stoke-on-Trent,1849,1,3976,0.9588,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+56,E01015771,Luton 003B,Northwell,Luton,"NHS Bedfordshire, Luton and Milton Keynes",2002,1,4165,0.9634,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+57,E01022031,Tendring 015D,Bluehouse,Tendring,NHS Suffolk and North East Essex,233,1,3331,0.9126,derived,95.2,priority,2026-12-30,2026-12-31,0,Baseline
+58,E01006957,Sefton 032C,Church,Sefton,NHS Cheshire and Merseyside,1117,2,3575,0.9353,derived,95.1,priority,2026-12-30,2026-12-31,0,Baseline
+59,E01021005,Hastings 004B,Ore,Hastings,NHS Sussex,2908,1,5938,0.9896,derived,95.1,priority,2026-12-30,2026-12-31,0,Baseline
+60,E01022841,Gosport 004E,Rowner & Holbrook,Gosport,NHS Hampshire and Isle of Wight,2093,2,4209,0.9642,derived,95.1,priority,2026-12-30,2026-12-31,0,Baseline
+61,E01006324,Wigan 033B,Leigh West,Wigan,NHS Greater Manchester,3044,2,7029,0.9919,derived,95.0,priority,2026-12-30,2026-12-31,0,Baseline
+62,E01022843,Gosport 008D,Harbourside & Town,Gosport,NHS Hampshire and Isle of Wight,2593,1,4749,0.9776,derived,95.0,priority,2026-12-30,2026-12-31,0,Baseline
+63,E01006310,Wigan 012D,Ince,Wigan,NHS Greater Manchester,1839,1,3857,0.9525,derived,94.9,priority,2026-12-30,2026-12-31,0,Baseline
+64,E01007011,Sefton 034C,Linacre,Sefton,NHS Cheshire and Merseyside,266,1,3283,0.9077,derived,94.9,priority,2026-12-30,2026-12-31,0,Baseline
+65,E01012579,Blackburn with Darwen 004A,Bastwell & Daisyfield,Blackburn with Darwen,NHS Lancashire and South Cumbria,2752,1,4969,0.9805,derived,94.9,priority,2026-12-30,2026-12-31,0,Baseline
+66,E01014254,Stoke-on-Trent 011C,Etruria & Hanley,Stoke-on-Trent,NHS Staffordshire and Stoke-on-Trent,2103,1,4033,0.9604,derived,94.9,priority,2026-12-30,2026-12-31,0,Baseline
+67,E01025218,Pendle 010E,Marsden & Southfield,Pendle,NHS Lancashire and South Cumbria,1683,1,3778,0.9478,derived,94.9,priority,2026-12-30,2026-12-31,0,Baseline
+68,E01012621,Blackburn with Darwen 012E,Mill Hill & Moorgate,Blackburn with Darwen,NHS Lancashire and South Cumbria,1303,1,3565,0.9348,derived,94.8,priority,2026-12-30,2026-12-31,0,Baseline
+69,E01024590,Swale 010C,Murston,Swale,NHS Kent and Medway,1161,1,3529,0.9307,derived,94.8,priority,2026-12-30,2026-12-31,0,Baseline
+70,E01025041,Hyndburn 006A,Central,Hyndburn,NHS Lancashire and South Cumbria,719,1,3392,0.9182,derived,94.8,priority,2026-12-30,2026-12-31,0,Baseline
+71,E01012781,Kingston upon Hull 034B,North Carr,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,1731,1,3724,0.9453,derived,94.7,priority,2026-12-30,2026-12-31,0,Baseline
+72,E01005004,Bury 016C,Radcliffe North & Ainsworth,Bury,NHS Greater Manchester,60,1,3201,0.8965,derived,94.6,priority,2026-12-30,2026-12-31,0,Baseline
+73,E01035485,Hammersmith and Fulham 001G,College Park & Old Oak,Hammersmith and Fulham,NHS North West London,1149,2,3458,0.9264,derived,94.6,priority,2026-12-30,2026-12-31,0,Baseline
+74,E01006327,Wigan 033E,Leigh West,Wigan,NHS Greater Manchester,3247,2,5958,0.988,derived,94.5,priority,2026-12-30,2026-12-31,0,Baseline
+75,E01007343,Barnsley 003D,Cudworth,Barnsley,NHS South Yorkshire,1191,2,3454,0.9257,derived,94.5,priority,2026-12-30,2026-12-31,0,Baseline
+76,E01011038,Kirklees 029A,Ashbrow,Kirklees,NHS West Yorkshire,3418,1,7132,0.9936,derived,94.5,priority,2026-12-30,2026-12-31,0,Baseline
+77,E01025181,Pendle 009A,Bradley,Pendle,NHS Lancashire and South Cumbria,1947,1,3737,0.9457,derived,94.4,priority,2026-12-30,2026-12-31,0,Baseline
+78,E01007020,Sefton 021A,Manor,Sefton,NHS Cheshire and Merseyside,3386,3,5777,0.9884,derived,94.3,priority,2026-12-30,2026-12-31,0,Baseline
+79,E01025083,Hyndburn 006F,Spring Hill,Hyndburn,NHS Lancashire and South Cumbria,1139,1,3407,0.9203,derived,94.3,priority,2026-12-30,2026-12-31,0,Baseline
+80,E01022030,Tendring 015C,Bluehouse,Tendring,NHS Suffolk and North East Essex,417,1,3210,0.8984,derived,94.2,priority,2026-12-30,2026-12-31,0,Baseline
+81,E01022042,Tendring 014A,St John's,Tendring,NHS Suffolk and North East Essex,1311,1,3438,0.9232,derived,94.2,priority,2026-12-30,2026-12-31,0,Baseline
+82,E01024684,Thanet 013C,Newington,Thanet,NHS Kent and Medway,3718,2,7628,0.9951,derived,94.1,priority,2026-12-30,2026-12-31,0,Baseline
+83,E01007022,Sefton 021B,Manor,Sefton,NHS Cheshire and Merseyside,3567,3,5936,0.988,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+84,E01011104,Kirklees 025C,Ashbrow,Kirklees,NHS West Yorkshire,3777,2,7760,0.9949,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+85,E01012862,Kingston upon Hull 025E,Newington & Gipsyville,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,1762,1,3541,0.9322,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+86,E01021968,Tendring 017A,Coppins,Tendring,NHS Suffolk and North East Essex,2013,1,3637,0.9396,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+87,E01022839,Gosport 007E,Brockhurst & Privett,Gosport,NHS Hampshire and Isle of Wight,3163,2,4564,0.9749,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+88,E01024895,Burnley 003F,Queensgate,Burnley,NHS Lancashire and South Cumbria,3186,1,4661,0.9757,derived,94.0,priority,2026-12-30,2026-12-31,0,Baseline
+89,E01013140,North East Lincolnshire 006B,East Marsh,North East Lincolnshire,NHS Humber and North Yorkshire,1921,1,3549,0.9329,derived,93.8,priority,2026-12-30,2026-12-31,0,Baseline
+90,E01033109,Kingston upon Hull 029F,Central,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,1887,2,3522,0.9319,derived,93.8,priority,2026-12-30,2026-12-31,0,Baseline
+91,E01004996,Bury 016B,Radcliffe West,Bury,NHS Greater Manchester,837,1,3230,0.9003,derived,93.7,priority,2026-12-30,2026-12-31,0,Baseline
+92,E01011122,Kirklees 018B,Dewsbury East,Kirklees,NHS West Yorkshire,895,1,3241,0.9019,derived,93.7,priority,2026-12-30,2026-12-31,0,Baseline
+93,E01011255,Kirklees 028D,Dewsbury South,Kirklees,NHS West Yorkshire,3033,1,4169,0.9646,derived,93.7,priority,2026-12-30,2026-12-31,0,Baseline
+94,E01012779,Kingston upon Hull 034A,North Carr,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,2463,1,3762,0.947,derived,93.7,priority,2026-12-30,2026-12-31,0,Baseline
+95,E01024215,Dover 013B,Town & Castle,Dover,NHS Kent and Medway,2828,1,3997,0.9582,derived,93.7,priority,2026-12-30,2026-12-31,0,Baseline
+96,E01024856,Burnley 003A,Bank Hall,Burnley,NHS Lancashire and South Cumbria,3295,1,4437,0.9708,derived,93.6,priority,2026-12-30,2026-12-31,0,Baseline
+97,E01006298,Wigan 037B,Leigh South,Wigan,NHS Greater Manchester,3031,2,4028,0.9604,derived,93.5,priority,2026-12-30,2026-12-31,0,Baseline
+98,E01011061,Kirklees 005B,Cleckheaton,Kirklees,NHS West Yorkshire,1557,1,3381,0.9165,derived,93.5,priority,2026-12-30,2026-12-31,0,Baseline
+99,E01011140,Kirklees 019C,Dewsbury West,Kirklees,NHS West Yorkshire,1922,1,3466,0.927,derived,93.5,priority,2026-12-30,2026-12-31,0,Baseline
+100,E01020992,Hastings 008E,Gensing,Hastings,NHS Sussex,3722,1,5115,0.9825,derived,93.5,priority,2026-12-30,2026-12-31,0,Baseline
+101,E01006333,Wigan 030B,Leigh Central & Higher Folds,Wigan,NHS Greater Manchester,3445,2,4451,0.9715,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+102,E01006334,Wigan 030C,Leigh Central & Higher Folds,Wigan,NHS Greater Manchester,3392,1,4396,0.9698,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+103,E01012780,Kingston upon Hull 034D,North Carr,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,2796,1,3828,0.9511,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+104,E01015658,Peterborough 007E,Paston and Walton,Peterborough,NHS Cambridgeshire and Peterborough,2025,1,3495,0.928,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+105,E01021020,Hastings 006D,Wishing Tree,Hastings,NHS Sussex,2774,1,3818,0.9504,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+106,E01021302,Basildon 013B,Pitsea North West,Basildon,NHS Mid and South Essex,3506,1,4527,0.9734,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+107,E01025084,Hyndburn 006G,Spring Hill,Hyndburn,NHS Lancashire and South Cumbria,2663,1,3765,0.947,derived,93.4,priority,2026-12-30,2026-12-31,0,Baseline
+108,E01002036,Haringey 002A,Northumberland Park,Haringey,NHS North Central London,3187,1,4096,0.9612,derived,93.3,priority,2026-12-30,2026-12-31,0,Baseline
+109,E01020994,Hastings 003B,Hollington,Hastings,NHS Sussex,1971,1,3447,0.9244,derived,93.3,priority,2026-12-30,2026-12-31,0,Baseline
+110,E01022001,Tendring 001D,Harwich & Kingsway,Tendring,NHS Suffolk and North East Essex,3246,1,4120,0.9631,derived,93.3,priority,2026-12-30,2026-12-31,0,Baseline
+111,E01010541,Wolverhampton 003C,Oxley,Wolverhampton,NHS Black Country,1818,1,3382,0.918,derived,93.2,priority,2026-12-30,2026-12-31,0,Baseline
+112,E01025042,Hyndburn 006B,Central,Hyndburn,NHS Lancashire and South Cumbria,3502,1,4330,0.9691,derived,93.2,priority,2026-12-30,2026-12-31,0,Baseline
+113,E01006328,Wigan 030A,Leigh Central & Higher Folds,Wigan,NHS Greater Manchester,4013,1,5327,0.9837,derived,93.1,priority,2026-12-30,2026-12-31,0,Baseline
+114,E01007332,Barnsley 006C,North East,Barnsley,NHS South Yorkshire,394,1,3036,0.877,derived,93.1,priority,2026-12-30,2026-12-31,0,Baseline
+115,E01012112,Redcar and Cleveland 015A,Eston,Redcar and Cleveland,NHS North East and North Cumbria,181,1,2994,0.8714,derived,93.1,priority,2026-12-30,2026-12-31,0,Baseline
+116,E01024584,Swale 010B,Milton Regis,Swale,NHS Kent and Medway,2282,1,3517,0.9296,derived,93.1,priority,2026-12-30,2026-12-31,0,Baseline
+117,E01032879,Gosport 008G,Harbourside & Town,Gosport,NHS Hampshire and Isle of Wight,3829,1,4757,0.9776,derived,93.1,priority,2026-12-30,2026-12-31,0,Baseline
+118,E01015642,Peterborough 021E,Orton Longueville,Peterborough,NHS Cambridgeshire and Peterborough,4197,2,5868,0.9877,derived,93.0,priority,2026-12-30,2026-12-31,0,Baseline
+119,E01015082,Plymouth 004B,Honicknowle,Plymouth,NHS Devon,2359,1,3490,0.9279,derived,92.9,priority,2026-12-30,2026-12-31,0,Baseline
+120,E01032878,Gosport 008F,Harbourside & Town,Gosport,NHS Hampshire and Isle of Wight,3993,1,4778,0.9788,derived,92.9,priority,2026-12-30,2026-12-31,0,Baseline
+121,E01004979,Bury 008C,Moorside,Bury,NHS Greater Manchester,2061,1,3377,0.9172,derived,92.8,priority,2026-12-30,2026-12-31,0,Baseline
+122,E01012622,Blackburn with Darwen 009C,Blackburn Central,Blackburn with Darwen,NHS Lancashire and South Cumbria,366,1,2995,0.8706,derived,92.8,priority,2026-12-30,2026-12-31,0,Baseline
+123,E01012788,Kingston upon Hull 002E,West Carr,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,1767,1,3302,0.9087,derived,92.8,priority,2026-12-30,2026-12-31,0,Baseline
+124,E01015149,Plymouth 009F,St Budeaux,Plymouth,NHS Devon,2014,1,3365,0.9158,derived,92.8,priority,2026-12-30,2026-12-31,0,Baseline
+125,E01021304,Basildon 013C,Pitsea North West,Basildon,NHS Mid and South Essex,3019,1,3739,0.9457,derived,92.8,priority,2026-12-30,2026-12-31,0,Baseline
+126,E01011256,Kirklees 028E,Dewsbury South,Kirklees,NHS West Yorkshire,3776,1,4305,0.9675,derived,92.7,priority,2026-12-30,2026-12-31,0,Baseline
+127,E01014218,Stoke-on-Trent 014A,"Bentilee, Ubberley & Townsend",Stoke-on-Trent,NHS Staffordshire and Stoke-on-Trent,689,1,3045,0.8772,derived,92.7,priority,2026-12-30,2026-12-31,0,Baseline
+128,E01025036,Hyndburn 008B,Barnfield,Hyndburn,NHS Lancashire and South Cumbria,240,1,2958,0.8655,derived,92.7,priority,2026-12-30,2026-12-31,0,Baseline
+129,E01034220,Newham 039D,Stratford,Newham,NHS North East London,4077,4,4754,0.9773,derived,92.7,priority,2026-12-30,2026-12-31,0,Baseline
+130,E01011100,Kirklees 022B,Ashbrow,Kirklees,NHS West Yorkshire,4652,2,7890,0.9945,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+131,E01015789,Luton 023D,South,Luton,"NHS Bedfordshire, Luton and Milton Keynes",2529,1,3483,0.9269,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+132,E01020980,Hastings 009C,Castle,Hastings,NHS Sussex,4673,1,8384,0.9952,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+133,E01020990,Hastings 008C,Gensing,Hastings,NHS Sussex,4207,1,5001,0.9795,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+134,E01022006,Tendring 002C,Dovercourt All Saints,Tendring,NHS Suffolk and North East Essex,3522,1,3965,0.9573,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+135,E01024682,Thanet 013A,Newington,Thanet,NHS Kent and Medway,4639,1,7547,0.9941,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+136,E01033806,Luton 021G,Central,Luton,"NHS Bedfordshire, Luton and Milton Keynes",3292,1,3816,0.9501,derived,92.6,priority,2026-12-30,2026-12-31,0,Baseline
+137,E01007004,Sefton 034A,Linacre,Sefton,NHS Cheshire and Merseyside,723,1,3014,0.8743,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+138,E01007403,Barnsley 011C,Monk Bretton,Barnsley,NHS South Yorkshire,244,1,2935,0.8618,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+139,E01011029,Kirklees 010B,Batley West,Kirklees,NHS West Yorkshire,1546,1,3203,0.8967,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+140,E01011138,Kirklees 019A,Dewsbury West,Kirklees,NHS West Yorkshire,4014,1,4436,0.9711,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+141,E01012111,Redcar and Cleveland 011D,Eston,Redcar and Cleveland,NHS North East and North Cumbria,955,2,3062,0.8805,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+142,E01012789,Kingston upon Hull 002F,West Carr,"Kingston upon Hull, City of",NHS Humber and North Yorkshire,1549,1,3197,0.8967,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+143,E01024676,Thanet 003A,Margate Central,Thanet,NHS Kent and Medway,415,1,2970,0.8662,derived,92.5,priority,2026-12-30,2026-12-31,0,Baseline
+144,E01011103,Kirklees 025B,Ashbrow,Kirklees,NHS West Yorkshire,4774,2,7910,0.9944,derived,92.4,priority,2026-12-30,2026-12-31,0,Baseline
+145,E01021268,Basildon 015B,Fryerns,Basildon,NHS Mid and South Essex,3077,2,3631,0.9394,derived,92.4,priority,2026-12-30,2026-12-31,0,Baseline
+146,E01021303,Basildon 011B,Pitsea North West,Basildon,NHS Mid and South Essex,4185,3,4600,0.9746,derived,92.4,priority,2026-12-30,2026-12-31,0,Baseline
+147,E01015046,Plymouth 026C,Devonport,Plymouth,NHS Devon,193,1,2915,0.8568,derived,92.3,priority,2026-12-30,2026-12-31,0,Baseline
+148,E01022032,Tendring 015E,Coppins,Tendring,NHS Suffolk and North East Essex,2134,1,3301,0.9094,derived,92.3,priority,2026-12-30,2026-12-31,0,Baseline
+149,E01006246,Wigan 034A,Leigh South,Wigan,NHS Greater Manchester,3739,2,3927,0.9559,derived,92.2,priority,2026-12-30,2026-12-31,0,Baseline
+150,E01013142,North East Lincolnshire 002D,East Marsh,North East Lincolnshire,NHS Humber and North Yorkshire,1281,1,3094,0.8836,derived,92.2,priority,2026-12-30,2026-12-31,0,Baseline

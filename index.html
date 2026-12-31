@@ -4,10 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laboratory-8</title>
-<meta name="description" content="Laboratory-8 (Lab 8) mines public health data, develops the best findings into solutions, and delivers them.">
+<meta name="description" content="Laboratory-8 (Lab 8) turns open public health data from NHS England, MHCLG and ONS into evidence, solutions and delivered outcomes for health teams.">
+<link rel="canonical" href="https://laboratory-8.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Laboratory-8">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Laboratory-8">
+<meta property="og:description" content="Laboratory-8 (Lab 8) turns open public health data from NHS England, MHCLG and ONS into evidence, solutions and delivered outcomes for health teams.">
+<meta property="og:url" content="https://laboratory-8.com/">
+<meta property="og:image" content="https://laboratory-8.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Laboratory-8, Lab 8: public health data turned into delivered outcomes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Laboratory-8">
+<meta name="twitter:description" content="Laboratory-8 (Lab 8) turns open public health data from NHS England, MHCLG and ONS into evidence, solutions and delivered outcomes for health teams.">
+<meta name="twitter:image" content="https://laboratory-8.com/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://laboratory-8.com/#org","name":"Laboratory-8","alternateName":"Lab 8","url":"https://laboratory-8.com/","logo":"https://laboratory-8.com/lab8-logo-512.png","description":"Laboratory-8 mines open public health data, develops the best findings into solutions and delivers them."},{"@type":"WebSite","@id":"https://laboratory-8.com/#site","url":"https://laboratory-8.com/","name":"Laboratory-8","alternateName":"Lab 8","inLanguage":"en-GB","publisher":{"@id":"https://laboratory-8.com/#org"}}]}</script>
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0B1220">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ctitle%3ELaboratory-8%20(Lab%208)%3C/title%3E%3Cdefs%3E%3ClinearGradient%20id='lg'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%2314D3A2'/%3E%3Cstop%20offset='1'%20stop-color='%233A64FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='32'%20height='32'%20rx='9'%20fill='url(%23lg)'/%3E%3Ccircle%20cx='16'%20cy='11'%20r='4.6'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='2.6'/%3E%3Ccircle%20cx='16'%20cy='21.2'%20r='5.4'%20fill='none'%20stroke='%23FFFFFF'%20stroke-opacity='.78'%20stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="lab8-logo-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <script>
 document.documentElement.classList.add("js");
@@ -195,6 +213,7 @@ table.ft{width:100%;border-collapse:collapse;font-size:.96rem}
 .badge{display:inline-block;font:500 .7rem "JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
 .badge.early{border-color:var(--o);color:var(--o)}
 .badge.opp{border-color:var(--b);color:var(--ink)}
+.badge.check{border-style:dashed;border-color:var(--mute);color:var(--mute)}
 .src{display:flex;flex-direction:column;gap:6px}
 .src a{display:inline-flex;gap:6px;align-items:flex-start;color:var(--o);font-weight:500;font-size:.9rem;text-decoration:none;line-height:1.35}
 .src a:hover{text-decoration:underline}
@@ -219,6 +238,16 @@ table.ft{width:100%;border-collapse:collapse;font-size:.96rem}
  .ft .res{white-space:normal}
  .fcount{margin-left:0;width:100%}
 }
+
+/* register card */
+.regcard{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:40px;padding:26px 28px;background:var(--panel);border:1px solid var(--line);border-radius:18px;text-decoration:none;transition:border-color .25s,transform .25s}
+.regcard:hover{border-color:var(--o);transform:translateY(-2px)}
+.regcard h3{font-size:1.3rem;margin-bottom:4px}
+.regcard p{font-size:.96rem;color:var(--mute);line-height:1.5}
+.regcard .go{display:inline-flex;gap:8px;align-items:center;color:var(--o);font-weight:600;white-space:nowrap}
+.regcard .go svg{width:18px;height:18px;transition:transform .25s}
+.regcard:hover .go svg{transform:translateX(4px)}
+@media(max-width:860px){.regcard{flex-direction:column;align-items:flex-start}}
 
 /* motion: entrance + scroll reveal */
 .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--d,0s)}
