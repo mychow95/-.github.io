@@ -27,6 +27,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ctitle%3ELaboratory-8%20(Lab%208)%3C/title%3E%3Cdefs%3E%3ClinearGradient%20id='lg'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%2314D3A2'/%3E%3Cstop%20offset='1'%20stop-color='%233A64FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='32'%20height='32'%20rx='9'%20fill='url(%23lg)'/%3E%3Ccircle%20cx='16'%20cy='11'%20r='4.6'%20fill='none'%20stroke='%23FFFFFF'%20stroke-width='2.6'/%3E%3Ccircle%20cx='16'%20cy='21.2'%20r='5.4'%20fill='none'%20stroke='%23FFFFFF'%20stroke-opacity='.78'%20stroke-width='2.6'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="lab8-logo-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script src="config.js"></script>
 <script>
 document.documentElement.classList.add("js");
 </script>
@@ -249,6 +250,31 @@ table.ft{width:100%;border-collapse:collapse;font-size:.96rem}
 .regcard:hover .go svg{transform:translateX(4px)}
 @media(max-width:860px){.regcard{flex-direction:column;align-items:flex-start}}
 
+/* gate */
+.gate{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:22px;padding:24px 28px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
+.gate h3{font-size:1.25rem;margin-bottom:4px}.gate p{font-size:.96rem;color:var(--mute);line-height:1.5}
+.gate .btn{white-space:nowrap}
+dialog#gate-dlg{margin:auto;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--ink);padding:0;width:min(480px,92vw);max-height:92vh;overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+dialog#gate-dlg::backdrop{background:rgba(5,8,15,.62);backdrop-filter:blur(5px)}
+.gd{padding:30px 30px 28px;position:relative}
+#gate-form{display:block;grid-template-columns:none}
+#gate-form[hidden],#gate-done[hidden]{display:none}
+#gate-form .btn{width:100%;justify-content:center}
+.gd h3{font-size:1.5rem;margin-bottom:6px;padding-right:34px}
+.gsub{color:var(--mute);margin-bottom:18px;line-height:1.5}
+.gx{position:absolute;right:14px;top:12px;width:38px;height:38px;border:0;background:transparent;color:var(--mute);font-size:1.7rem;line-height:1;border-radius:50%;cursor:pointer}
+.gx:hover{background:var(--panel2);color:var(--ink)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#gate-form>div{margin-bottom:12px}
+.gh{position:absolute;left:-9999px;height:0;overflow:hidden}
+.gc{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;line-height:1.45;color:var(--mute);margin:6px 0 4px}
+.gc input{width:auto;margin-top:3px;flex:none}
+.gc a{color:var(--o)}
+.gmsg{min-height:1.3em;font-size:.9rem;color:var(--ink);margin:8px 0}
+.gbtns{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}.gbtns .btn.ghost{margin-left:0}
+.gnote{font-size:.8rem;color:var(--mute);line-height:1.5}
+@media(max-width:860px){.gate{flex-direction:column;align-items:flex-start}.g2{grid-template-columns:1fr}.gd{padding:26px 22px}}
+
 /* motion: entrance + scroll reveal */
 .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--d,0s)}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}}
@@ -295,7 +321,7 @@ table.ft{width:100%;border-collapse:collapse;font-size:.96rem}
 <div class="next rv"><a href="data.html"><svg class="l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Data</a><a href="delivery.html">Delivery<svg class="r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
 
 </main>
-<footer><div class="wrap"><span>&copy; <span id="y"></span> Laboratory-8 (Lab 8). Research leads are statistical associations, not medical advice or proven findings.</span><small>Icons: Lucide (ISC licence). Fonts: Bricolage Grotesque, Instrument Sans and JetBrains Mono (SIL Open Font Licence).</small></div></footer>
+<footer><div class="wrap"><span>&copy; <span id="y"></span> Laboratory-8 (Lab 8). Research leads are statistical associations, not medical advice or proven findings.</span><small><a href="privacy.html">Privacy</a> · Icons: Lucide (ISC licence). Fonts: Bricolage Grotesque, Instrument Sans and JetBrains Mono (SIL Open Font Licence).</small></div></footer>
 <script>
 document.getElementById("y").textContent=new Date().getFullYear();
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
