@@ -254,6 +254,20 @@ table.ft{width:100%;border-collapse:collapse;font-size:.96rem}
 .gate{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:22px;padding:24px 28px;background:var(--panel);border:1px solid var(--line);border-radius:18px}
 .gate h3{font-size:1.25rem;margin-bottom:4px}.gate p{font-size:.96rem;color:var(--mute);line-height:1.5}
 .gate .btn{white-space:nowrap}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:22px}
+.area{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px 30px}
+.area h3{font-size:1.3rem;margin-bottom:6px}
+.area .am{font:500 .78rem "JetBrains Mono",monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:0 0 4px}
+.area .ar2{font-size:.9rem;color:var(--mute);margin:0 0 16px}
+.area .atop{font-size:1rem;line-height:1.5;color:var(--o);font-weight:600;margin:0}
+.area .atop b{display:block;font:500 .7rem "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.defs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:22px}
+.defs>div{background:var(--panel);padding:22px}
+.defs b{display:block;font:700 1.02rem "Bricolage Grotesque",system-ui,sans-serif;margin-bottom:6px}
+.defs p{font-size:.92rem;color:var(--mute);line-height:1.55;margin:0}
+.ft .ar{display:block;font-weight:400;font-size:.8rem;color:var(--mute);margin-top:2px}
+.ft .badge.known{border-color:var(--ink);color:var(--ink)}
+@media(max-width:860px){.areas{grid-template-columns:1fr}.defs{grid-template-columns:1fr}}
 dialog#gate-dlg{margin:auto;border:1px solid var(--line);border-radius:22px;background:var(--panel);color:var(--ink);padding:0;width:min(480px,92vw);max-height:92vh;overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
 dialog#gate-dlg::backdrop{background:rgba(5,8,15,.62);backdrop-filter:blur(5px)}
 .gd{padding:30px 30px 28px;position:relative}
